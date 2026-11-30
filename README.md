@@ -1,6 +1,6 @@
 <div align="center">
   <picture>
-    <img src="./assets/header-wave.svg" width="100%" alt="Morgan Engle" />
+    <img src="./assets/header-wave.svg" width="100%" alt="Romeo Seva III" />
   </picture>
 
   <picture>
