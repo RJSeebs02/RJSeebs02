@@ -17,8 +17,8 @@
 <p><b>🔭 COSMIC TELEMETRY</b><br /><sub>ecosystem &amp; repository star map</sub></p>
 
 <p align="center">
-  <a href="https://github.com/morgan-mordata?tab=repositories">
-    <img src="./galaxy.svg" width="100%" alt="Morgan Engle Whirling Repo Galaxy" />
+  <a href="https://github.com/RJSeebs02?tab=repositories">
+    <img src="./galaxy.svg" width="100%" alt="RJSeebs02 Whirling Repo Galaxy" />
   </a>
 </p>
 
