@@ -1,95 +1,82 @@
 <div align="center">
-  <picture>
-    <img src="./assets/header-wave.svg" width="100%" alt="Romeo Seva III" />
-  </picture>
-
-  <picture>
-    <img src="./assets/typing-tagline.svg" width="360" alt="Dynamic Tagline" />
-  </picture>
-  <br />
-
-  I build full-stack apps for the web and mobile, from React and Node.js frontends to Laravel backends and Flutter or React Native apps. I care about clean, maintainable code and shipping features that solve real problems.
+  <img src="./assets/header.svg" width="100%" alt="Romeo Seva III — Software Developer" />
+  <br /><br />
+  <img src="./assets/typing-tagline.svg" width="360" alt="Building full-stack apps, web to mobile." />
 </div>
 
+<br />
 
----
+<img src="./assets/section-about.svg" width="100%" alt="01 About Me" />
 
-<p><b>🔭 COSMIC TELEMETRY</b><br /><sub>tech stack star map</sub></p>
+I build full-stack apps for the web and mobile, from React and Node.js frontends to Laravel backends and Flutter or React Native apps. I care about clean, maintainable code and shipping features that solve real problems.
+
+- 🧩 &nbsp;Comfortable across the stack: UI, APIs and databases
+- 📱 &nbsp;Building cross-platform mobile apps with React Native and Flutter
+- 🌐 &nbsp;See my work at **[romeoseva.vercel.app](https://romeoseva.vercel.app)**
+
+<br />
+
+<img src="./assets/section-what-i-do.svg" width="100%" alt="02 What I Do" />
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>🌐 Web Development</h4>
+      Responsive, component-driven frontends built with React, TypeScript and Tailwind CSS.
+    </td>
+    <td width="50%" valign="top">
+      <h4>⚙️ Backend &amp; APIs</h4>
+      REST APIs, authentication and business logic with Node.js and Laravel.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>📱 Mobile Apps</h4>
+      Cross-platform iOS and Android apps with React Native and Flutter.
+    </td>
+    <td width="50%" valign="top">
+      <h4>🗄️ Databases</h4>
+      Schema design and queries across PostgreSQL, MySQL and SQLite.
+    </td>
+  </tr>
+</table>
+
+<br />
+
+<img src="./assets/section-tech-stack.svg" width="100%" alt="03 Tech Stack" />
 
 <p align="center">
   <a href="https://github.com/RJSeebs02?tab=repositories">
-    <img src="./galaxy.svg" width="100%" alt="Romeo Seva III Tech Stack Galaxy" />
+    <img src="./galaxy.svg" width="100%" alt="Tech stack galaxy: TypeScript, JavaScript, React, React Native, Node.js, Laravel, Flutter, Tailwind, PostgreSQL, MySQL, SQLite and Git" />
   </a>
 </p>
 
----
+<table>
+  <tr><td width="150"><b>Languages</b></td><td><code>TypeScript</code> <code>JavaScript</code> <code>PHP</code> <code>Dart</code></td></tr>
+  <tr><td width="150"><b>Frontend</b></td><td><code>React</code> <code>Tailwind CSS</code></td></tr>
+  <tr><td width="150"><b>Backend</b></td><td><code>Node.js</code> <code>Laravel</code></td></tr>
+  <tr><td width="150"><b>Mobile</b></td><td><code>React Native</code> <code>Flutter</code></td></tr>
+  <tr><td width="150"><b>Databases</b></td><td><code>PostgreSQL</code> <code>MySQL</code> <code>SQLite</code></td></tr>
+  <tr><td width="150"><b>Tools</b></td><td><code>Git</code></td></tr>
+</table>
 
-<p><b>🧭 INTERACTIVE BREAKDOWN</b><br /><sub>tap to expand or collapse</sub></p>
+<br />
 
-<details>
-  <summary>⚡ <strong>Core Capabilities &amp; Focus</strong></summary>
-  <br />
-  
-  🌐 <strong>Web Development:</strong> Responsive, component-driven frontends built with React, TypeScript, and Tailwind CSS.<br />
-  
-  ⚙️ <strong>Backend &amp; APIs:</strong> REST APIs, authentication, and business logic with Node.js and Laravel.<br />
-  
-  📱 <strong>Mobile Apps:</strong> Cross-platform iOS and Android apps with React Native and Flutter.<br />
-  
-  🗄️ <strong>Databases:</strong> Schema design and queries across PostgreSQL, MySQL, and SQLite.
-</details>
-
-
-<details>
-  <summary>🧰 <strong>Tech Stack</strong></summary>
-  <br />
-
-| Domain | Languages &amp; Tools |
-| :--- | :--- |
-| **Languages**  | TypeScript, JavaScript, PHP, Dart |
-| **Frontend**  | React, Tailwind CSS |
-| **Backend**  | Node.js, Laravel |
-| **Mobile**  | React Native, Flutter |
-| **Databases**  | PostgreSQL, MySQL, SQLite |
-| **Tools**  | Git |
-
-</details>
-
-
-
----
+<img src="./assets/section-connect.svg" width="100%" alt="04 Connect" />
 
 <p align="center">
-  <i>"Write clean code, ship real solutions, keep learning."</i> 
+  <i>"Write clean code, ship real solutions, keep learning."</i>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/romeo-iii-seva-65a899343/"><img src="./assets/linkedin.svg" height="24" alt="LinkedIn" /></a>
-  <a href="https://www.instagram.com/meo._.nnaise/"><img src="./assets/instagram.svg" height="24" alt="Instagram" /></a>
+  <a href="https://romeoseva.vercel.app"><img src="./assets/portfolio.svg" height="36" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/romeo-iii-seva-65a899343/"><img src="./assets/linkedin.svg" height="36" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/meo._.nnaise/"><img src="./assets/instagram.svg" height="36" alt="Instagram" /></a>
+  <a href="https://github.com/RJSeebs02"><img src="./assets/github.svg" height="36" alt="GitHub" /></a>
 </p>
 
-<p align="center">
-  <a href="https://github.com/RJSeebs02"><img src="./assets/github.svg" height="22" alt="GitHub" /></a>
-  <a href="https://romeoseva.vercel.app"><img src="./assets/portfolio.svg" height="22" alt="Portfolio" /></a>
-</p>
+<br />
 
-<p align="center">
-  <picture>
-    <img src="./assets/footer-wave.svg" width="100%" alt="Footer wave" />
-  </picture>
-</p>
+<img src="./assets/footer.svg" width="100%" alt="Thanks for visiting" />
 
-
----
-
-## 🛠️ Use This Template
-
-Built with custom hand-coded SVGs (`#05070D` / `#334480` / `#8DA2FF`)—no third-party stat trackers, rate-limited metric cards, or bloated badge walls.
-
-1. [Fork this repository](https://github.com/morgan-mordata/morgan-mordata/fork) (or click [Use this template](https://github.com/morgan-mordata/morgan-mordata/generate) and set it to **Public**) and rename it to `<your-username>`.
-2. Follow the [SVG & Asset Customization Guide](./CUSTOMIZE.md) to swap node labels, audio metadata, and colors.
-3. Update the bio, project links, and destination URLs in `README.md` with your own.
-
-> If you use this template for your profile, consider giving the repo a **Star** ⭐ so other developers can find it.
-
-Just want the star map? Copy [`galaxy.svg`](./galaxy.svg) standalone into your existing profile repo. Released under the **[MIT License](./LICENSE)**.
+<p align="center"><sub>Based on a profile template by <a href="https://github.com/morgan-mordata/morgan-mordata">Morgan Engle</a> · MIT License</sub></p>
