@@ -18,7 +18,7 @@
 
 <p align="center">
   <a href="https://github.com/RJSeebs02?tab=repositories">
-    <img src="./galaxy.svg" width="100%" alt="RJSeebs02 Whirling Repo Galaxy" />
+    <img src="./galaxy.svg" width="100%" alt="RJSeebs02 Tech Stack Galaxy" />
   </a>
 </p>
 
