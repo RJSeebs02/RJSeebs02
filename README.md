@@ -6,44 +6,19 @@
 
 <br />
 
-<picture><img src="./assets/section-about.svg" width="100%" alt="01 About Me" /></picture>
+<picture><img src="./assets/about.svg" width="100%" alt="About me: I build web and mobile apps, from the database schema to the production deploy. Software Developer at Axiapac, based in Bacolod City, Philippines, working remotely with teams in Australia and the US. Open to freelance work. BSIT, Magna Cum Laude, University of St. La Salle. Speaks English, Tagalog and Hiligaynon." /></picture>
 
-I build full-stack apps for the web and mobile, from React and Node.js frontends to Laravel backends and Flutter or React Native apps. I care about clean, maintainable code and shipping features that solve real problems.
+<br /><br />
 
-- 🧩 &nbsp;Comfortable across the stack: UI, APIs and databases
-- 📱 &nbsp;Building cross-platform mobile apps with React Native and Flutter
-- 🌐 &nbsp;See my work at **[romeoseva.vercel.app](https://romeoseva.vercel.app)**
+<picture><img src="./assets/what-i-do.svg" width="100%" alt="What I do: web development with React, TypeScript and Tailwind CSS; backend and APIs with Laravel; mobile apps with React Native, Expo and Flutter; testing with Jest, MSW and Maestro and deployment to DigitalOcean." /></picture>
 
-<br />
+<br /><br />
 
-<picture><img src="./assets/section-what-i-do.svg" width="100%" alt="02 What I Do" /></picture>
+<picture><img src="./assets/experience.svg" width="100%" alt="Experience: Software Developer at Axiapac Pty Ltd (Apr 2026 to present); Full-Stack Web Developer at JMV Support Inc. (Jul 2025 to Apr 2026); Software Engineer Intern at iReply Back Office Services (Jan to Apr 2025); Freelance Backend Developer at IBento Creatives (Jun to Sept 2024)." /></picture>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>🌐 Web Development</h4>
-      Responsive, component-driven frontends built with React, TypeScript and Tailwind CSS.
-    </td>
-    <td width="50%" valign="top">
-      <h4>⚙️ Backend &amp; APIs</h4>
-      REST APIs, authentication and business logic with Node.js and Laravel.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h4>📱 Mobile Apps</h4>
-      Cross-platform iOS and Android apps with React Native and Flutter.
-    </td>
-    <td width="50%" valign="top">
-      <h4>🗄️ Databases</h4>
-      Schema design and queries across PostgreSQL, MySQL and SQLite.
-    </td>
-  </tr>
-</table>
+<br /><br />
 
-<br />
-
-<picture><img src="./assets/section-tech-stack.svg" width="100%" alt="03 Tech Stack" /></picture>
+<picture><img src="./assets/section-tech-stack.svg" width="100%" alt="04 Tech Stack" /></picture>
 
 <p align="center">
   <a href="https://github.com/RJSeebs02?tab=repositories">
@@ -51,22 +26,11 @@ I build full-stack apps for the web and mobile, from React and Node.js frontends
   </a>
 </p>
 
-<table>
-  <tr><td width="150"><b>Languages</b></td><td><code>TypeScript</code> <code>JavaScript</code> <code>PHP</code> <code>Dart</code></td></tr>
-  <tr><td width="150"><b>Frontend</b></td><td><code>React</code> <code>Tailwind CSS</code></td></tr>
-  <tr><td width="150"><b>Backend</b></td><td><code>Node.js</code> <code>Laravel</code></td></tr>
-  <tr><td width="150"><b>Mobile</b></td><td><code>React Native</code> <code>Flutter</code></td></tr>
-  <tr><td width="150"><b>Databases</b></td><td><code>PostgreSQL</code> <code>MySQL</code> <code>SQLite</code></td></tr>
-  <tr><td width="150"><b>Tools</b></td><td><code>Git</code></td></tr>
-</table>
+<picture><img src="./assets/stack.svg" width="100%" alt="Languages: TypeScript, JavaScript, PHP, Dart, HTML/CSS. Frontend: React, TanStack Query, Tailwind CSS, Vite. Mobile: React Native, Expo, Flutter. Backend: Laravel, Laravel Reverb, Node.js, OpenAPI. Databases: MySQL, SQLite, PostgreSQL. Integrations: Stripe, Wise, Twilio. Testing: Jest, MSW, Maestro. Infra and tools: Git, DigitalOcean, Nginx, Linux." /></picture>
 
-<br />
+<br /><br />
 
-<picture><img src="./assets/section-connect.svg" width="100%" alt="04 Connect" /></picture>
-
-<p align="center">
-  <i>"Write clean code, ship real solutions, keep learning."</i>
-</p>
+<picture><img src="./assets/connect.svg" width="100%" alt="Connect: have a project in mind or looking for a developer? My inbox is open for roles, freelance work, or just a chat about tech." /></picture>
 
 <p align="center">
   <a href="https://romeoseva.vercel.app"><img src="./assets/portfolio.svg" height="36" alt="Portfolio" /></a>
@@ -78,4 +42,4 @@ I build full-stack apps for the web and mobile, from React and Node.js frontends
 
 <picture><img src="./assets/footer.svg" width="100%" alt="Thanks for visiting" /></picture>
 
-<p align="center"><sub>Based on a profile template by <a href="https://github.com/morgan-mordata/morgan-mordata">Morgan Engle</a> · MIT License</sub></p>
+<p align="center"><sub>Galaxy SVG by <a href="https://github.com/morgan-mordata/morgan-mordata">Morgan Engle</a></sub></p>

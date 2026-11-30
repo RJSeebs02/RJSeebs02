@@ -7,7 +7,7 @@
     </linearGradient>
   </defs>
   <rect x="0.75" y="0.75" width="852.5" height="42.5" rx="12" fill="#070A13" stroke="#1F2A44" stroke-width="1.5" />
-  <text x="20" y="27.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#5EEAD4">03</text>
+  <text x="20" y="27.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" font-weight="700" fill="#5EEAD4">04</text>
   <text x="50" y="27.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="700" letter-spacing="2.4" fill="#EEF2FF">TECH STACK</text>
   <rect x="176" y="21.5" width="626" height="1.2" fill="url(#line)" />
   <g transform="translate(826,22)" fill="#A78BFA">
