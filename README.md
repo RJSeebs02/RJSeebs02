@@ -14,11 +14,11 @@
 
 ---
 
-<p><b>🔭 COSMIC TELEMETRY</b><br /><sub>ecosystem &amp; repository star map</sub></p>
+<p><b>🔭 COSMIC TELEMETRY</b><br /><sub>tech stack star map</sub></p>
 
 <p align="center">
   <a href="https://github.com/morgan-mordata?tab=repositories">
-    <img src="./galaxy.svg" width="100%" alt="Morgan Engle Whirling Repo Galaxy" />
+    <img src="./galaxy.svg" width="100%" alt="Romeo Seva III Tech Stack Galaxy" />
   </a>
 </p>
 
