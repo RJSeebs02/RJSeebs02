@@ -8,7 +8,7 @@
   </picture>
   <br />
 
-  I focus on how products feel and function. Bridging design systems, creative direction, and modern AI prototyping to ship real, usable MVPs without slow boilerplate.
+  I build full-stack apps for the web and mobile, from React and Node.js frontends to Laravel backends and Flutter or React Native apps. I care about clean, maintainable code and shipping features that solve real problems.
 </div>
 
 
@@ -17,25 +17,10 @@
 <p><b>🔭 COSMIC TELEMETRY</b><br /><sub>tech stack star map</sub></p>
 
 <p align="center">
-  <a href="https://github.com/morgan-mordata?tab=repositories">
+  <a href="https://github.com/RJSeebs02?tab=repositories">
     <img src="./galaxy.svg" width="100%" alt="Romeo Seva III Tech Stack Galaxy" />
   </a>
 </p>
-
----
-
-<p><b>✦ BRIGHTEST STARS</b><br /><sub>what i'm building, managing &amp; contributing to</sub></p>
-
-🏗️  **[MorData](https://mordata.io):** Sovereign registry & enterprise discovery infrastructure.<br />
-
-🌌  **[Glass&Void](https://www.glassandvoid.com):** Optical intelligence hub & field companion for photographers.<br />
-
-〰️  **[WVFM Labs](https://wvfmlabs.com):** Creative studio house producing client products, media, and visual systems.<br />
-
-🛸  **[Moonizen](https://moonizens.com) / [Moonizen Studios](https://moonizenstudios.com):** Contributing to studio production, creative strategy, and digital experiences.<br />
-
-🧩  **Sandbox Projects:** AI-driven UI patterns, utility tools, and design-led MVPs.
-
 
 ---
 
@@ -45,25 +30,28 @@
   <summary>⚡ <strong>Core Capabilities &amp; Focus</strong></summary>
   <br />
   
-  🎯 <strong>UI/UX Architecture:</strong> End-to-end user flows, interactive wireframes, and scalable interface systems.<br />
+  🌐 <strong>Web Development:</strong> Responsive, component-driven frontends built with React, TypeScript, and Tailwind CSS.<br />
   
-  🪩 <strong>Creative Direction:</strong> Brand identity, bespoke vector systems, and cohesive product storytelling.<br />
+  ⚙️ <strong>Backend &amp; APIs:</strong> REST APIs, authentication, and business logic with Node.js and Laravel.<br />
   
-  ⚡ <strong>Rapid AI Prototyping:</strong> Translating complex product logic into functional MVPs with AI-assisted workflows.<br />
+  📱 <strong>Mobile Apps:</strong> Cross-platform iOS and Android apps with React Native and Flutter.<br />
   
-  🛠️ <strong>Product Production:</strong> Technical scoping, asset pipelines, and hands-on studio delivery from concept to launch.
+  🗄️ <strong>Databases:</strong> Schema design and queries across PostgreSQL, MySQL, and SQLite.
 </details>
 
 
 <details>
-  <summary>🧰 <strong>Creative &amp; AI Build Stack</strong></summary>
+  <summary>🧰 <strong>Tech Stack</strong></summary>
   <br />
 
-| Domain | Tools &amp; Platforms |
+| Domain | Languages &amp; Tools |
 | :--- | :--- |
-| **Design &amp; UI/UX**  | Figma, Visme, Hand-Coded SVG Systems |
-| **AI Prototyping**  | Grok, Google AI Studio, OpenAI Codex |
-| **Studio &amp; Production**  | GitHub Workflows, Asset Pipelines, WVFM Labs |
+| **Languages**  | TypeScript, JavaScript, PHP, Dart |
+| **Frontend**  | React, Tailwind CSS |
+| **Backend**  | Node.js, Laravel |
+| **Mobile**  | React Native, Flutter |
+| **Databases**  | PostgreSQL, MySQL, SQLite |
+| **Tools**  | Git |
 
 </details>
 
@@ -72,31 +60,18 @@
 ---
 
 <p align="center">
-  <i>"Focusing on utility, visual precision, and seamless user experiences."</i> 
+  <i>"Write clean code, ship real solutions, keep learning."</i> 
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/morgan-engle-599aa5211"><img src="./assets/linkedin.svg" height="24" alt="LinkedIn" /></a>
-  <a href="https://x.com/Morgan_MLE"><img src="./assets/x.svg" height="24" alt="X" /></a>
-  <a href="https://www.instagram.com/morganengle93"><img src="./assets/instagram.svg" height="24" alt="Instagram" /></a>
-  <a href="https://open.spotify.com/user/wx3y2nmx5w3mc001m8ny65i91"><img src="./assets/spotify.svg" height="24" alt="Spotify" /></a>
+  <a href="https://www.linkedin.com/in/romeo-iii-seva-65a899343/"><img src="./assets/linkedin.svg" height="24" alt="LinkedIn" /></a>
+  <a href="https://www.instagram.com/meo._.nnaise/"><img src="./assets/instagram.svg" height="24" alt="Instagram" /></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/morgan-mordata"><img src="./assets/github.svg" height="22" alt="GitHub" /></a>
-  <a href="https://Mordata.io"><img src="./assets/mordata.svg" height="22" alt="MorData.io" /></a>
-  <a href="https://x.com/MorData_IO"><img src="./assets/mordata-x.svg" height="22" alt="@MorData_IO" /></a>
+  <a href="https://github.com/RJSeebs02"><img src="./assets/github.svg" height="22" alt="GitHub" /></a>
+  <a href="https://romeoseva.vercel.app"><img src="./assets/portfolio.svg" height="22" alt="Portfolio" /></a>
 </p>
-
-<p align="center">
-<p align="center">
-  <a href="https://open.spotify.com/playlist/5XYymhLN9Fx6ZT8r0GEQ1C">
-    <img src="./cognitive-yield.svg" width="460" alt="Cognitive Yield — Spotify Playlist by Morgan Engle" />
-  </a>
-  <br />
-  <sub><i>Zero-vocal electronic &amp; ambient for multi-hour builds</i></sub>
-</p>
-
 
 <p align="center">
   <picture>
