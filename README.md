@@ -1,12 +1,12 @@
 <div align="center">
-  <img src="./assets/header.svg" width="100%" alt="Romeo Seva III — Software Developer" />
+  <picture><img src="./assets/header.svg" width="100%" alt="Romeo Seva III — Software Developer" /></picture>
   <br /><br />
-  <img src="./assets/typing-tagline.svg" width="360" alt="Building full-stack apps, web to mobile." />
+  <picture><img src="./assets/typing-tagline.svg" width="360" alt="Building full-stack apps, web to mobile." /></picture>
 </div>
 
 <br />
 
-<img src="./assets/section-about.svg" width="100%" alt="01 About Me" />
+<picture><img src="./assets/section-about.svg" width="100%" alt="01 About Me" /></picture>
 
 I build full-stack apps for the web and mobile, from React and Node.js frontends to Laravel backends and Flutter or React Native apps. I care about clean, maintainable code and shipping features that solve real problems.
 
@@ -16,7 +16,7 @@ I build full-stack apps for the web and mobile, from React and Node.js frontends
 
 <br />
 
-<img src="./assets/section-what-i-do.svg" width="100%" alt="02 What I Do" />
+<picture><img src="./assets/section-what-i-do.svg" width="100%" alt="02 What I Do" /></picture>
 
 <table>
   <tr>
@@ -43,11 +43,11 @@ I build full-stack apps for the web and mobile, from React and Node.js frontends
 
 <br />
 
-<img src="./assets/section-tech-stack.svg" width="100%" alt="03 Tech Stack" />
+<picture><img src="./assets/section-tech-stack.svg" width="100%" alt="03 Tech Stack" /></picture>
 
 <p align="center">
   <a href="https://github.com/RJSeebs02?tab=repositories">
-    <img src="./galaxy.svg" width="100%" alt="Tech stack galaxy: TypeScript, JavaScript, React, React Native, Node.js, Laravel, Flutter, Tailwind, PostgreSQL, MySQL, SQLite and Git" />
+    <picture><img src="./galaxy.svg" width="100%" alt="Tech stack galaxy: TypeScript, JavaScript, React, React Native, Node.js, Laravel, Flutter, Tailwind, PostgreSQL, MySQL, SQLite and Git" /></picture>
   </a>
 </p>
 
@@ -62,7 +62,7 @@ I build full-stack apps for the web and mobile, from React and Node.js frontends
 
 <br />
 
-<img src="./assets/section-connect.svg" width="100%" alt="04 Connect" />
+<picture><img src="./assets/section-connect.svg" width="100%" alt="04 Connect" /></picture>
 
 <p align="center">
   <i>"Write clean code, ship real solutions, keep learning."</i>
@@ -72,11 +72,10 @@ I build full-stack apps for the web and mobile, from React and Node.js frontends
   <a href="https://romeoseva.vercel.app"><img src="./assets/portfolio.svg" height="36" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/romeo-iii-seva-65a899343/"><img src="./assets/linkedin.svg" height="36" alt="LinkedIn" /></a>
   <a href="https://www.instagram.com/meo._.nnaise/"><img src="./assets/instagram.svg" height="36" alt="Instagram" /></a>
-  <a href="https://github.com/RJSeebs02"><img src="./assets/github.svg" height="36" alt="GitHub" /></a>
 </p>
 
 <br />
 
-<img src="./assets/footer.svg" width="100%" alt="Thanks for visiting" />
+<picture><img src="./assets/footer.svg" width="100%" alt="Thanks for visiting" /></picture>
 
 <p align="center"><sub>Based on a profile template by <a href="https://github.com/morgan-mordata/morgan-mordata">Morgan Engle</a> · MIT License</sub></p>
