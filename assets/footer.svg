@@ -1,17 +1,17 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 854 110" width="100%">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#070A13" />
-      <stop offset="100%" stop-color="#0D1226" />
+      <stop offset="0%" stop-color="#0A0A0A" />
+      <stop offset="100%" stop-color="#170B0C" />
     </linearGradient>
     <linearGradient id="surface" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#2E1A6B" />
-      <stop offset="100%" stop-color="#070A13" />
+      <stop offset="0%" stop-color="#3B0A0A" />
+      <stop offset="100%" stop-color="#0A0A0A" />
     </linearGradient>
     <linearGradient id="atmo" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#A78BFA" stop-opacity="0" />
-      <stop offset="50%" stop-color="#5EEAD4" stop-opacity="0.95" />
-      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0" />
+      <stop offset="0%" stop-color="#7F1D1D" stop-opacity="0" />
+      <stop offset="50%" stop-color="#EF4444" stop-opacity="0.95" />
+      <stop offset="100%" stop-color="#7F1D1D" stop-opacity="0" />
     </linearGradient>
     <filter id="blur" x="-20%" y="-200%" width="140%" height="500%"><feGaussianBlur stdDeviation="10" /></filter>
     <clipPath id="card"><rect x="1" y="1" width="852" height="108" rx="20" /></clipPath>
@@ -51,7 +51,7 @@
       <animate attributeName="opacity" values="0.6;1;0.6" dur="6s" repeatCount="indefinite" />
     </path>
     <path d="M -213,400 A 640,318 0 0,1 1067,400" fill="none" stroke="url(#atmo)" stroke-width="1.6" />
-    <text x="427" y="48" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#8B9BB8">THANKS FOR VISITING <tspan fill="#5EEAD4">✦</tspan> SEE YOU IN ORBIT</text>
+    <text x="427" y="48" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="2" fill="#A3A3A3">THANKS FOR VISITING <tspan fill="#EF4444">✦</tspan> SEE YOU IN ORBIT</text>
   </g>
-  <rect x="1" y="1" width="852" height="108" rx="20" fill="none" stroke="#1F2A44" stroke-width="1.5" />
+  <rect x="1" y="1" width="852" height="108" rx="20" fill="none" stroke="#2E1517" stroke-width="1.5" />
 </svg>

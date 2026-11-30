@@ -1,26 +1,26 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 854 240" width="100%">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0D1226" />
-      <stop offset="100%" stop-color="#070A13" />
+      <stop offset="0%" stop-color="#170B0C" />
+      <stop offset="100%" stop-color="#0A0A0A" />
     </linearGradient>
     <radialGradient id="planet" cx="35%" cy="30%" r="75%">
-      <stop offset="0%" stop-color="#C4B5FD" />
-      <stop offset="45%" stop-color="#6D28D9" />
-      <stop offset="100%" stop-color="#1E1147" />
+      <stop offset="0%" stop-color="#FCA5A5" />
+      <stop offset="45%" stop-color="#B91C1C" />
+      <stop offset="100%" stop-color="#2A0707" />
     </radialGradient>
     <radialGradient id="planetGlow" cx="50%" cy="50%" r="50%">
-      <stop offset="55%" stop-color="#A78BFA" stop-opacity="0.35" />
-      <stop offset="100%" stop-color="#A78BFA" stop-opacity="0" />
+      <stop offset="55%" stop-color="#EF4444" stop-opacity="0.3" />
+      <stop offset="100%" stop-color="#EF4444" stop-opacity="0" />
     </radialGradient>
     <linearGradient id="ring" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#5EEAD4" stop-opacity="0.15" />
-      <stop offset="50%" stop-color="#5EEAD4" stop-opacity="0.9" />
-      <stop offset="100%" stop-color="#5EEAD4" stop-opacity="0.15" />
+      <stop offset="0%" stop-color="#EF4444" stop-opacity="0.15" />
+      <stop offset="50%" stop-color="#EF4444" stop-opacity="0.9" />
+      <stop offset="100%" stop-color="#EF4444" stop-opacity="0.15" />
     </linearGradient>
     <linearGradient id="nameGrad" x1="0" y1="0" x2="1" y2="0">
-      <stop offset="0%" stop-color="#EEF2FF" />
-      <stop offset="100%" stop-color="#C7D2FE" />
+      <stop offset="0%" stop-color="#FAFAFA" />
+      <stop offset="100%" stop-color="#FECACA" />
     </linearGradient>
     <filter id="blur" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="38" /></filter>
     <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.2" result="b" /><feMerge><feMergeNode in="b" /><feMergeNode in="SourceGraphic" /></feMerge></filter>
@@ -34,10 +34,10 @@
   <g clip-path="url(#card)">
     <rect width="854" height="240" fill="url(#bg)" />
     <!-- Aurora glow -->
-    <ellipse cx="200" cy="40" rx="260" ry="70" fill="#5EEAD4" opacity="0.16" filter="url(#blur)">
+    <ellipse cx="200" cy="40" rx="260" ry="70" fill="#EF4444" opacity="0.16" filter="url(#blur)">
       <animate attributeName="cx" values="180;260;180" dur="16s" repeatCount="indefinite" />
     </ellipse>
-    <ellipse cx="620" cy="210" rx="280" ry="80" fill="#A78BFA" opacity="0.2" filter="url(#blur)">
+    <ellipse cx="620" cy="210" rx="280" ry="80" fill="#991B1B" opacity="0.3" filter="url(#blur)">
       <animate attributeName="cx" values="640;560;640" dur="18s" repeatCount="indefinite" />
     </ellipse>
     <!-- Stars -->
@@ -90,7 +90,7 @@
       <circle cx="170" cy="144" r="1" opacity="0.60"></circle>
     </g>
     <!-- Shooting star -->
-    <line x1="0" y1="0" x2="54" y2="14" stroke="#5EEAD4" stroke-width="1.4" stroke-linecap="round" opacity="0">
+    <line x1="0" y1="0" x2="54" y2="14" stroke="#EF4444" stroke-width="1.4" stroke-linecap="round" opacity="0">
       <animateMotion path="M 380,20 L 600,80" dur="7s" repeatCount="indefinite" />
       <animate attributeName="opacity" values="0;0.9;0;0" keyTimes="0;0.06;0.16;1" dur="7s" repeatCount="indefinite" />
     </line>
@@ -101,31 +101,31 @@
         <ellipse rx="112" ry="22" fill="none" stroke="url(#ring)" stroke-width="2.4" opacity="0.55" />
       </g>
       <circle r="56" fill="url(#planet)" />
-      <path d="M -50,-14 C -20,-4 22,-22 52,-10" fill="none" stroke="#DDD6FE" stroke-opacity="0.18" stroke-width="5" stroke-linecap="round" />
-      <path d="M -46,18 C -14,26 20,10 48,20" fill="none" stroke="#1E1147" stroke-opacity="0.35" stroke-width="6" stroke-linecap="round" />
+      <path d="M -50,-14 C -20,-4 22,-22 52,-10" fill="none" stroke="#FEE2E2" stroke-opacity="0.18" stroke-width="5" stroke-linecap="round" />
+      <path d="M -46,18 C -14,26 20,10 48,20" fill="none" stroke="#2A0707" stroke-opacity="0.4" stroke-width="6" stroke-linecap="round" />
       <g transform="rotate(-18)">
         <path d="M -112,0 A 112,22 0 0,0 112,0" fill="none" stroke="url(#ring)" stroke-width="3" />
-        <path d="M -98,0 A 98,17 0 0,0 98,0" fill="none" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="1.2" />
+        <path d="M -98,0 A 98,17 0 0,0 98,0" fill="none" stroke="#D4D4D4" stroke-opacity="0.45" stroke-width="1.2" />
       </g>
       <!-- Moon -->
       <g>
         <animateMotion path="M 140,0 A 140,46 0 1,1 -140,0 A 140,46 0 1,1 140,0" dur="14s" repeatCount="indefinite" />
-        <circle r="6" fill="#5EEAD4" filter="url(#glow)" />
+        <circle r="6" fill="#EF4444" filter="url(#glow)" />
       </g>
     </g>
     <!-- Text -->
     <g class="rise">
-      <text x="56" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#5EEAD4" letter-spacing="0.5">~/romeo-seva $ whoami<tspan fill="#5EEAD4"><animate attributeName="opacity" values="1;0;1" dur="1s" calcMode="discrete" repeatCount="indefinite" />▍</tspan></text>
+      <text x="56" y="76" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" fill="#EF4444" letter-spacing="0.5">~/romeo-seva $ whoami<tspan fill="#EF4444"><animate attributeName="opacity" values="1;0;1" dur="1s" calcMode="discrete" repeatCount="indefinite" />▍</tspan></text>
     </g>
     <g class="rise d1">
       <text x="54" y="132" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="50" font-weight="800" fill="url(#nameGrad)" letter-spacing="-1">Romeo Seva III</text>
     </g>
     <g class="rise d2">
-      <text x="56" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#B4C0DD" letter-spacing="0.3">Software Developer</text>
+      <text x="56" y="168" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="19" font-weight="500" fill="#A3A3A3" letter-spacing="0.3">Software Developer</text>
     </g>
     <g class="rise d3">
-      <g transform="translate(56,196)"><rect width="47" height="24" rx="12" fill="#5EEAD4" fill-opacity="0.1" stroke="#5EEAD4" stroke-opacity="0.55" /><text x="23" y="16" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#5EEAD4">Web</text></g><g transform="translate(113,196)"><rect width="70" height="24" rx="12" fill="#A78BFA" fill-opacity="0.1" stroke="#A78BFA" stroke-opacity="0.55" /><text x="35" y="16" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#A78BFA">Mobile</text></g><g transform="translate(192,196)"><rect width="100" height="24" rx="12" fill="#F0ABFC" fill-opacity="0.1" stroke="#F0ABFC" stroke-opacity="0.55" /><text x="50" y="16" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#F0ABFC">Full-Stack</text></g>
+      <g transform="translate(56,196)"><rect width="47" height="24" rx="12" fill="#EF4444" fill-opacity="0.1" stroke="#EF4444" stroke-opacity="0.55" /><text x="23" y="16" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#EF4444">Web</text></g><g transform="translate(113,196)"><rect width="70" height="24" rx="12" fill="#D4D4D4" fill-opacity="0.1" stroke="#D4D4D4" stroke-opacity="0.55" /><text x="35" y="16" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#D4D4D4">Mobile</text></g><g transform="translate(192,196)"><rect width="100" height="24" rx="12" fill="#F87171" fill-opacity="0.1" stroke="#F87171" stroke-opacity="0.55" /><text x="50" y="16" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" font-weight="600" fill="#F87171">Full-Stack</text></g>
     </g>
   </g>
-  <rect x="1" y="1" width="852" height="238" rx="20" fill="none" stroke="#1F2A44" stroke-width="1.5" />
+  <rect x="1" y="1" width="852" height="238" rx="20" fill="none" stroke="#2E1517" stroke-width="1.5" />
 </svg>

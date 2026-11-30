@@ -30,7 +30,7 @@
 
 <br /><br />
 
-<picture><img src="./assets/connect.svg" width="100%" alt="Connect: have a project in mind or looking for a developer? My inbox is open for roles, freelance work, or just a chat about tech." /></picture>
+<picture><img src="./assets/connect.svg" width="100%" alt="Connect: reach me through the links below for freelance work, or just a chat about tech." /></picture>
 
 <p align="center">
   <a href="https://romeoseva.vercel.app"><img src="./assets/portfolio.svg" height="36" alt="Portfolio" /></a>
@@ -42,4 +42,4 @@
 
 <picture><img src="./assets/footer.svg" width="100%" alt="Thanks for visiting" /></picture>
 
-<p align="center"><sub>Galaxy SVG by <a href="https://github.com/morgan-mordata/morgan-mordata">Morgan Engle</a></sub></p>
+<p align="center"><sub>Galaxy SVG by <a href="https://github.com/morgan-mordata/morgan-mordata">Morgan Engle</a> · <a href="./LICENSE">MIT License</a></sub></p>
